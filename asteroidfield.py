@@ -3,6 +3,7 @@ import random
 from asteroid import Asteroid
 from constants import SCREEN_WIDTH, SCREEN_HEIGHT, ASTEROID_MIN_RADIUS, ASTEROID_KINDS, ASTEROID_SPAWN_RATE_SECONDS, ASTEROID_MAX_RADIUS
 
+
 class AsteroidField(pygame.sprite.Sprite):
     edges = [
         [
